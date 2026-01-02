@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: open-webui
+  namespace: llm-simple
+spec:
+  selector:
+    app: open-webui
+  ports:
+  - protocol: TCP
+    port: 3000
+    targetPort: 8080
+  type: NodePort
